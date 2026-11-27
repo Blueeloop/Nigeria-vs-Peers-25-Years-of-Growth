@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nigeria vs Peers — Growth Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="dashboard">
+  <header class="hero">
+    <div>
+      <div class="eyebrow">Growth monitor</div>
+      <h1>Nigeria vs Peers</h1>
+      <p>GDP per capita and real growth comparison · Built with Python, HTML and CSS</p>
+    </div>
+    <div class="period">
+      <span>Study period</span>
+      <strong>2000 – 2025</strong>
+    </div>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi">
+      <div class="label">GDP per capita</div>
+      <div class="value">$2,369</div>
+      <span class="meta">Nigeria · 2025 · constant 2015 US$</span>
+    </div>
+    <div class="kpi">
+      <div class="label">Indexed since 2000</div>
+      <div class="value">166.6</div>
+      <span class="meta">Nigeria · 2000 = 100</span>
+    </div>
+    <div class="kpi">
+      <div class="label">Average real growth</div>
+      <div class="value">4.76%</div>
+      <span class="meta">Nigeria · annual average</span>
+    </div>
+    <div class="kpi">
+      <div class="label">COVID-year growth</div>
+      <div class="value">-6.37%</div>
+      <span class="meta">Nigeria · 2020</span>
+    </div>
+  </section>
+
+  <section class="panel summary">
+    <h2>Executive summary</h2>
+    <p>Nigeria&#x27;s GDP per capita rose from $1,422 in 2000 to $2,369 in 2025, an index of 166.6. That trails Vietnam, India and Ghana. Nigeria&#x27;s indexed per-capita peak was 181.9 in 2015; by 2025 it had not regained that level.</p>
+  </section>
+
+  <div class="main-grid">
+    <section class="panel primary">
+      <h2>Indexed GDP per capita</h2>
+      <p class="kicker">Nigeria and peer countries · 2000 = 100</p>
+      <div class="chart"><img src="gdp_per_capita_indexed_2000.png" alt="GDP per capita indexed to 2000"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Country comparison</h2>
+      <p class="kicker">Long-run growth and per-capita performance</p>
+      <table>
+        <thead>
+          <tr><th>Country</th><th class="num">Index</th><th class="num">CAGR</th><th class="num">Avg growth</th></tr>
+        </thead>
+        <tbody><tr class='ng-row'><td>Nigeria</td><td class='num'>166.6</td><td class='num'>2.06%</td><td class='num'>4.76%</td></tr><tr><td>Ghana</td><td class='num'>221.1</td><td class='num'>3.23%</td><td class='num'>5.60%</td></tr><tr><td>Kenya</td><td class='num'>159.6</td><td class='num'>1.89%</td><td class='num'>4.36%</td></tr><tr><td>South Africa</td><td class='num'>121.5</td><td class='num'>0.78%</td><td class='num'>2.18%</td></tr><tr><td>India</td><td class='num'>333.5</td><td class='num'>4.94%</td><td class='num'>6.25%</td></tr><tr><td>Vietnam</td><td class='num'>355.4</td><td class='num'>5.20%</td><td class='num'>6.39%</td></tr></tbody>
+      </table>
+    </section>
+  </div>
+
+  <div class="chart-grid">
+    <section class="panel">
+      <h2>GDP per capita levels</h2>
+      <p class="kicker">Constant 2015 US$ by country</p>
+      <div class="chart"><img src="gdp_per_capita_levels.png" alt="GDP per capita levels"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Real GDP growth</h2>
+      <p class="kicker">Annual growth with Nigeria's recession and COVID dip</p>
+      <div class="chart"><img src="real_growth_comparison.png" alt="Real GDP growth comparison"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Average annual growth</h2>
+      <p class="kicker">Country ranking across the full period</p>
+      <div class="chart"><img src="average_growth_by_country.png" alt="Average growth by country"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Source: World Bank World Development Indicators.</span>
+    <span>Built with Python, HTML and CSS.</span>
+    <span>Method notes are documented in the project README.</span>
+  </footer>
+</div>
+</body>
+</html>
