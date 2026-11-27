@@ -2,7 +2,7 @@
 
 ## Source
 
-World Bank World Development Indicators (WDI) API.
+[World Bank World Development Indicators (WDI) API](https://api.worldbank.org/v2/country/NGA;GHA;KEN;ZAF;IND;VNM/indicator/NY.GDP.PCAP.KD?format=json&date=2000:2025&per_page=1000).
 
 Indicators:
 

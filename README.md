@@ -1,7 +1,6 @@
 # Nigeria vs Peers: 25 Years of Growth
 
-This project examines how Nigeria's GDP per capita and real GDP growth compared with Ghana, Kenya, South Africa, India and Vietnam between 2000 and 2025. It uses World Bank World Development Indicators data pulled directly from the World Bank API, then presents the results as a country-year panel, indexed comparison figures and a one-page visual dashboard.
-
+This project examines how Nigeria's GDP per capita and real GDP growth compared with Ghana, Kenya, South Africa, India and Vietnam between 2000 and 2025. Data were pulled directly from the [World Bank WDI API](https://api.worldbank.org/v2/country/NGA;GHA;KEN;ZAF;IND;VNM/indicator/NY.GDP.PCAP.KD?format=json&date=2000:2025&per_page=1000), then presented as a country-year panel, indexed comparison figures and a one-page visual dashboard.
 
 ## Dashboard
 
@@ -30,7 +29,7 @@ The data cover Nigeria, Ghana, Kenya, South Africa, India and Vietnam from 2000 
 
 ## Approach
 
-1. Pulled both indicators directly from the World Bank API.
+1. Pulled both indicators directly from the [World Bank WDI API](https://api.worldbank.org/v2/country/NGA;GHA;KEN;ZAF;IND;VNM/indicator/NY.GDP.PCAP.KD?format=json&date=2000:2025&per_page=1000).
 2. Normalized the API responses into a clean country-year dataset.
 3. Built a balanced panel with 156 observations.
 4. Indexed each country's GDP per capita to 2000 = 100.
@@ -61,12 +60,6 @@ The growth chart highlights Nigeria's 2016 recession and the larger 2020 COVID c
 Nigeria sits in the middle of the peer group on average annual real growth, but lower on long-run GDP per capita gains.
 
 Read the [analytical memo](reports/memo.md) for the full interpretation.
-
-## Languages Used
-
-- **Python** — programming language for API extraction, data cleaning, analysis, figure generation and dashboard build logic.
-- **HTML** — markup language for the dashboard structure and content.
-- **CSS** — stylesheet language for the responsive layout and visual theme.
 
 ## Tech stack
 
