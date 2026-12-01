@@ -138,3 +138,14 @@ py -3 src/build_dashboard.py
 ## Attribution
 
 Source: World Bank World Development Indicators. Indicator definitions and handling rules are documented in the [data notes](notes/data_notes.md).
+
+## Processed data dictionary
+
+All processed files are in `data/processed/`.
+
+- `data/raw/gdp_per_capita.json` and `data/raw/real_growth.json` are unmodified World Bank WDI API responses refreshed by `src/fetch_wdi.py`.
+- `growth_panel.csv` (156 rows: six countries x 26 years): `country_code`, `country`, `year`, `gdp_per_capita_constant_2015_usd`, `real_growth_annual_pct` and `gdp_per_capita_index_2000`.
+- `gdp_per_capita_index_2000.csv` (26 rows): one row per year from 2000 to 2025, with one column per country; every country equals 100.0 in 2000.
+- `summary_stats.csv` (6 rows): one row per country with `gdp_per_capita_2000`, `gdp_per_capita_2025`, `gdp_per_capita_index_2000`, `gdp_per_capita_cagr_pct` and `avg_growth_annual_pct`.
+
+The summary fields are derived from `growth_panel.csv`; they are not separate WDI series.
